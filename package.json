@@ -1,0 +1,66 @@
+{
+    "name": "slack-context-search",
+    "version": "1.0.0",
+    "description": "CLI tool to search Slack channel history and generate context documents for AI assistants",
+    "type": "module",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "bin": {
+        "slack-search": "./dist/index.js"
+    },
+    "exports": {
+        ".": {
+            "import": "./dist/index.js",
+            "types": "./dist/index.d.ts"
+        },
+        "./client": {
+            "import": "./dist/slack-client.js",
+            "types": "./dist/slack-client.d.ts"
+        }
+    },
+    "files": [
+        "dist",
+        "README.md",
+        "LICENSE"
+    ],
+    "scripts": {
+        "build": "tsc",
+        "dev": "tsx src/index.ts",
+        "prepublishOnly": "pnpm build",
+        "lint": "eslint src/",
+        "typecheck": "tsc --noEmit"
+    },
+    "keywords": [
+        "slack",
+        "search",
+        "cli",
+        "context",
+        "ai",
+        "llm",
+        "history",
+        "analysis"
+    ],
+    "author": "Michael Nusair",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/MichaelNusair/slack-search.git"
+    },
+    "bugs": {
+        "url": "https://github.com/MichaelNusair/slack-search/issues"
+    },
+    "homepage": "https://github.com/MichaelNusair/slack-search#readme",
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "dependencies": {
+        "@slack/web-api": "^7.0.0",
+        "chalk": "^5.3.0",
+        "commander": "^12.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "tsx": "^4.7.0",
+        "typescript": "^5.3.0"
+    }
+}
