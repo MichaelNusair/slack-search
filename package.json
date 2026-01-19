@@ -1,5 +1,5 @@
 {
-    "name": "slack-context-search",
+    "name": "@tenxtools/slack-search",
     "version": "1.0.0",
     "description": "CLI tool to search Slack channel history and generate context documents for AI assistants",
     "type": "module",
